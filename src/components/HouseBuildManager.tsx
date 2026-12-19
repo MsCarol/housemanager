@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, type ChangeEvent } from "react";
+import Link from "next/link";
 import type { Project } from "@/lib/types";
 import { useProject } from "@/lib/storage";
 import { fmtDate, projectSummary } from "@/lib/metrics";
@@ -9,7 +10,7 @@ import { PhasesView } from "./PhasesView";
 import { BudgetView } from "./BudgetView";
 import { ContractorsView } from "./ContractorsView";
 import { ConfirmButton } from "./ConfirmButton";
-import { Field, ProgressBar, btnSecondary, input } from "./ui";
+import { Field, ProgressBar, btnPrimary, btnSecondary, input } from "./ui";
 
 type Tab = "overview" | "phases" | "budget" | "contractors";
 
@@ -81,6 +82,9 @@ export function HouseBuildManager() {
             </p>
           </div>
           <div className="flex flex-wrap gap-2">
+            <Link href="/plan" className={btnPrimary}>
+              House plan
+            </Link>
             <button type="button" className={btnSecondary} onClick={() => setEditingProject((v) => !v)}>
               {editingProject ? "Done" : "Edit project"}
             </button>
