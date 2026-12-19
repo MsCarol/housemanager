@@ -158,7 +158,7 @@ export default function PlanPage() {
       <Sheet id="notes" title="Notes and assumptions">
         <ul className="list-disc space-y-1 pl-5 text-sm text-zinc-700">
           <li>This is a concept layout to agree the size and arrangement. Construction drawings must be prepared and stamped by a registered architect and structural engineer and approved by the county before building starts.</li>
-          <li>The 50 × 100 ft zone is assumed to sit at one side of the parcel with road access along its short side. The remaining land is shown indicatively; confirm its dimensions from the title deed or survey.</li>
+          <li>The house sits on a 50 × 100 ft zone at one side of the parcel, with the access road along the 50 ft side. The remaining land is shown indicatively; confirm its dimensions from the title deed or survey.</li>
           <li>The house faces the road. The north arrow is assumed; rotate the layout on site so bedrooms get morning sun and the lounge avoids the hot afternoon side.</li>
           <li>Structure: reinforced concrete frame and slabs with masonry infill walls, on strip or pad foundations depending on soil tests.</li>
           <li>Services: rainwater to the tank behind the kitchen, septic or bio-digester at the rear corner, electrical meter at the gate pillar.</li>
